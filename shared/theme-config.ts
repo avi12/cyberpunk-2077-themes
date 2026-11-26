@@ -26,8 +26,11 @@ const PROPERTIES = {
 };
 
 // Firefox ignores Chrome's omnibox_* keys and paints the address bar from toolbar_field*, so those are derived from them.
-function withFirefoxAddressBar(colors: Theme["colors"]): Theme["colors"] {
-  if (!colors) return colors;
+function withFirefoxAddressBar(colors: Theme["colors"]) {
+  if (!colors) {
+    return colors;
+  }
+
   const { omnibox_background, omnibox_text } = colors;
   return {
     ...colors,
@@ -56,10 +59,16 @@ export function getThemeConfig({ name, description, author, geckoId, colors, tin
       return {
         name,
         description,
-        icons: { 128: "icon-128.png" },
+        icons: {
+          128: "icon-128.png"
+        },
         ...(browser === "firefox" && {
           author,
-          browser_specific_settings: { gecko: { id: geckoId } }
+          browser_specific_settings: {
+            gecko: {
+              id: geckoId
+            }
+          }
         }),
         theme: {
           images: IMAGES,
@@ -75,7 +84,10 @@ export function getThemeConfig({ name, description, author, geckoId, colors, tin
       "build:done"(wxt) {
         rmSync(join(wxt.config.outDir, PLACEHOLDER_OUTPUT), { force: true });
         mkdirSync(join(wxt.config.outDir, dirname(NEW_TAB_BACKGROUND)), { recursive: true });
-        cpSync(wxt.config.browser === "firefox" ? BACKGROUNDS.firefox : BACKGROUNDS.chrome, join(wxt.config.outDir, NEW_TAB_BACKGROUND));
+        cpSync(
+          wxt.config.browser === "firefox" ? BACKGROUNDS.firefox : BACKGROUNDS.chrome,
+          join(wxt.config.outDir, NEW_TAB_BACKGROUND)
+        );
       }
     }
   };
