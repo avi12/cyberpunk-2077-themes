@@ -2,15 +2,15 @@
   "name": "@cyberpunk-2077-themes/dark",
   "version": "0.0.4",
   "private": true,
-  "license": "Apache-2.0",
   "homepage": "https://github.com/avi12/cyberpunk-2077-themes#readme",
+  "bugs": "https://github.com/avi12/cyberpunk-2077-themes/issues",
+  "license": "Apache-2.0",
+  "author": "Avi <avi6106@gmail.com>",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/avi12/cyberpunk-2077-themes.git",
     "directory": "packages/dark"
   },
-  "bugs": "https://github.com/avi12/cyberpunk-2077-themes/issues",
-  "author": "Avi <avi6106@gmail.com>",
   "type": "module",
   "scripts": {
     "postinstall": "wxt prepare",

@@ -20,7 +20,7 @@
     "lint:fix": "avi12-lint --fix"
   },
   "devDependencies": {
-    "lint-config": "github:avi12/lint-config#v0.12.0",
+    "lint-config": "github:avi12/lint-config#v0.13.0",
     "oxfmt": "^0.78.0",
     "oxlint": "1.90.0",
     "tsrs": "0.25.0-ts7.1.0-beta",
