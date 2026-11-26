@@ -1,29 +1,34 @@
 {
   "name": "cyberpunk-2077-themes",
   "private": true,
-  "license": "Apache-2.0",
   "homepage": "https://github.com/avi12/cyberpunk-2077-themes",
+  "bugs": "https://github.com/avi12/cyberpunk-2077-themes/issues",
+  "license": "Apache-2.0",
+  "author": "Avi <avi6106@gmail.com>",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/avi12/cyberpunk-2077-themes.git"
   },
-  "bugs": "https://github.com/avi12/cyberpunk-2077-themes/issues",
+  "workspaces": [
+    "packages/*"
+  ],
   "scripts": {
-    "typecheck": "pnpm -r typecheck",
-    "ext:build": "pnpm -r ext:build",
-    "ext:zip": "pnpm -r ext:zip",
+    "typecheck": "bun run --filter '*' typecheck",
+    "ext:build": "bun run --filter '*' ext:build",
+    "ext:zip": "bun run --filter '*' ext:zip",
     "lint": "avi12-lint",
     "lint:fix": "avi12-lint --fix"
   },
   "devDependencies": {
-    "avi12-lint": "github:avi12/lint-config#v0.4.15&path:/packages/avi12-lint",
+    "lint-config": "github:avi12/lint-config#v0.12.0",
     "oxfmt": "^0.78.0",
-    "oxfmt-config-avi12": "github:avi12/lint-config#v0.4.15&path:/packages/oxfmt-config",
     "oxlint": "1.90.0",
-    "oxlint-config-avi12": "github:avi12/lint-config#v0.4.15&path:/packages/oxlint-config",
-    "oxlint-plugin-naming": "github:avi12/lint-config#v0.4.15&path:/packages/oxlint-plugin-naming",
     "tsrs": "0.25.0-ts7.1.0-beta",
     "wxt": "^0.20.27"
   },
-  "author": "Avi <avi6106@gmail.com>"
+  "packageManager": "bun@1.4.5",
+  "trustedDependencies": [
+    "esbuild",
+    "spawn-sync"
+  ]
 }
