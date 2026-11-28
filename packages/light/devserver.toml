@@ -1,0 +1,2 @@
+# The dev browsers' locked profile files stay out of the build's file watcher
+profiles-directory = "node_modules/.cache/ext-dev-server/profiles"
