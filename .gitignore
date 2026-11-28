@@ -5,3 +5,6 @@ dist/
 .verify/
 *.env
 .idea/
+user-profiles/
+.dev-logs/
+node_modules/.cache/

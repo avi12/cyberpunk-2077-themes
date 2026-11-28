@@ -14,12 +14,20 @@
   ],
   "scripts": {
     "typecheck": "bun run --filter '*' typecheck",
+    "dev:dark": "bun run devtool dev --package dark",
+    "dev:dark:edge": "bun run devtool dev --package dark --edge",
+    "dev:dark:firefox": "bun run devtool dev --package dark --firefox",
+    "dev:light": "bun run devtool dev --package light",
+    "dev:light:edge": "bun run devtool dev --package light --edge",
+    "dev:light:firefox": "bun run devtool dev --package light --firefox",
+    "devtool": "cargo run --release --quiet --manifest-path node_modules/ext-dev-server/Cargo.toml --target-dir node_modules/.cache/ext-dev-server --bin devtool --",
     "ext:build": "bun run --filter '*' ext:build",
     "ext:zip": "bun run --filter '*' ext:zip",
     "lint": "avi12-lint",
     "lint:fix": "avi12-lint --fix"
   },
   "devDependencies": {
+    "ext-dev-server": "github:avi12/ext-dev-server#v0.2.0",
     "lint-config": "github:avi12/lint-config#v0.13.1",
     "oxfmt": "^0.78.0",
     "oxlint": "1.90.0",

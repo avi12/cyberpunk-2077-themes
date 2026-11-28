@@ -5,6 +5,7 @@
     "": {
       "name": "cyberpunk-2077-themes",
       "devDependencies": {
+        "ext-dev-server": "github:avi12/ext-dev-server#v0.2.0",
         "lint-config": "github:avi12/lint-config#v0.13.1",
         "oxfmt": "^0.78.0",
         "oxlint": "1.90.0",
@@ -539,6 +540,8 @@
     "eventemitter3": ["eventemitter3@5.0.4", "", {}, "sha512-mlsTRyGaPBjPedk6Bvw+aqbsXDtoAyAzm5MO7JgU+yVRyMQ5O8bD4Kcci7BS85f93veegeCPkL8R4GLClnjLFw=="],
 
     "exsolve": ["exsolve@1.2.0", "", {}, "sha512-h1pQPR9XoeSMdntRNCjyTznaume4UpfXrULBnlkZ2CUM/G5eSa+pBByGldO5uR8dxbPC+OuJXsPPNf+JZ81ADg=="],
+
+    "ext-dev-server": ["ext-dev-server@github:avi12/ext-dev-server#c712e20", {}, "avi12-ext-dev-server-c712e20", "sha512-FiymlnVKxSAOe8oeLPQTVBzmHNbC/S2fi0j/mzbVIqOhVWJ0PS4GeMPFk2uNO6PPVqjSgWHwQozC2cXLgL7Ahg=="],
 
     "fast-deep-equal": ["fast-deep-equal@3.1.3", "", {}, "sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q=="],
 
