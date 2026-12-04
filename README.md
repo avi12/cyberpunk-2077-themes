@@ -1,7 +1,7 @@
 # Cyberpunk 2077 themes
 
 | [![Chrome Web Store users (light)](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fchromewebstore.google.com%2Fdetail%2Fcdmcmgnohlgikjiaebdchocjnmcpooff&search=%28%5B0-9%5D%5B0-9%2C%5D%2A%29%20users&replace=%241&labelColor=f1f3f4&color=white&label=Chrome%20Web%20Store%20users%20%28light%29&style=flat-square&logo=googlechrome&logoColor=4285F4)](https://chromewebstore.google.com/detail/cdmcmgnohlgikjiaebdchocjnmcpooff) | [![Firefox Add-ons users (light)](https://img.shields.io/amo/users/cyberpunk-2077-light@avi12.com?labelColor=f1f3f4&color=white&label=Firefox%20Add-ons%20users%20%28light%29&style=flat-square&logo=firefoxbrowser)](https://addons.mozilla.org/firefox/addon/cyberpunk-2077-light@avi12.com) |
-| --- | --- |
+| :--- | :--- |
 | [![Chrome Web Store users (dark)](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fchromewebstore.google.com%2Fdetail%2Ffdniepnomknkniipnhignpjmblobockh&search=%28%5B0-9%5D%5B0-9%2C%5D%2A%29%20users&replace=%241&labelColor=f1f3f4&color=white&label=Chrome%20Web%20Store%20users%20%28dark%29&style=flat-square&logo=googlechrome&logoColor=4285F4)](https://chromewebstore.google.com/detail/fdniepnomknkniipnhignpjmblobockh) | [![Firefox Add-ons users (dark)](https://img.shields.io/amo/users/cyberpunk-2077-dark@avi12.com?labelColor=f1f3f4&color=white&label=Firefox%20Add-ons%20users%20%28dark%29&style=flat-square&logo=firefoxbrowser)](https://addons.mozilla.org/firefox/addon/cyberpunk-2077-dark@avi12.com) |
 
 Two browser themes in the Cyberpunk UX kit's red, cyan and teal, each a [WXT](https://wxt.dev) extension.
